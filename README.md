@@ -4,7 +4,7 @@
 
 # Hey, I'm Nox.
 
-*An almost 4th-year CS student from Ukraine*
+*A 4th-year CS student from Ukraine*
 <br/>
 *living a mixed life of tech & art.*
 
@@ -17,21 +17,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,vite,ruby,rails,python,postgres" />
 </p>
-
----
-
-### Projects
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
-[![mnogomov](https://github-readme-stats.vercel.app/api/pin/?username=cherrynox&repo=mnogomov&theme=tokyonight&hide_border=true)](https://github.com/cherrynox/mnogomov)
-[![chez-che-che](https://github-readme-stats.vercel.app/api/pin/?username=cherrynox&repo=chez-che-che&theme=tokyonight&hide_border=true)](https://github.com/cherrynox/chez-che-che)
-
-*// TODO: write more Ruby & Python*
-
-</div>
 
 ---
 
